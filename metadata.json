@@ -1,0 +1,6 @@
+{
+  "name": "R.A.M Plumbing & Heating Solutions",
+  "description": "Domestic and commercial plumbing, oil-fired boiler installations, heating systems, and 24/7 emergency call-outs serving Newtownabbey, Belfast and surrounding areas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
